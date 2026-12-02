@@ -8,7 +8,7 @@ import os
 import sys
 
 # the bounty this commit enters
-CONTEST = "u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f"
+CONTEST = "u-shino-pitch-a-game-in-one-line-a0014c57"
 
 ENTRIES = {
     # a phone at 1% battery, in its own voice

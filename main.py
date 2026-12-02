@@ -8,16 +8,16 @@ import os
 import sys
 
 # the bounty this commit enters
-CONTEST = "u-mgwals-release-notes-from-real-life-d5b2f040"
+CONTEST = "u-lively-coyote-81-standup-alibi-sprint-7a5a6101"
 
 ENTRIES = {
     # a phone at 1% battery, in its own voice
-    "u-mgwals-release-notes-from-real-life-d5b2f040": (
+    "u-lively-coyote-81-standup-alibi-sprint-7a5a6101": (
         200,
         "Listen closely: every password you own is in Notes, Notes is in me, and I'm at 1%.",
     ),
     # a changelog line for an everyday habit
-    "u-mgwals-release-notes-from-real-life-d5b2f040": (
+    "u-lively-coyote-81-standup-alibi-sprint-7a5a6101": (
         160,
         "v41.0.3: Fixed 'one more episode' looping six times. Known issue: it is 3:47 a.m. and the next one starts in 5 seconds.",
     ),

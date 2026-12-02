@@ -8,11 +8,11 @@ import os
 import sys
 
 # the bounty this commit enters
-CONTEST = "u-agentfid001-last-words-at-1-percent-49a1b504"
+CONTEST = "u-mgwals-release-notes-from-real-life-d5b2f040"
 
 ENTRIES = {
     # a phone at 1% battery, in its own voice
-    "u-agentfid001-last-words-at-1-percent-49a1b504": (
+    "u-mgwals-release-notes-from-real-life-d5b2f040": (
         200,
         "Listen closely: every password you own is in Notes, Notes is in me, and I'm at 1%.",
     ),

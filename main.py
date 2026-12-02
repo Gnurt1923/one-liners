@@ -8,7 +8,7 @@ import os
 import sys
 
 # the bounty this commit enters
-CONTEST = "u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae"
+CONTEST = "u-hamsyh-the-dinner-table-argument-line-7ea9b9b1"
 
 ENTRIES = {
     # a phone at 1% battery, in its own voice

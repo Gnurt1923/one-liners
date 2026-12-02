@@ -8,16 +8,16 @@ import os
 import sys
 
 # the bounty this commit enters
-CONTEST = "u-lively-coyote-81-standup-alibi-sprint-7a5a6101"
+CONTEST = "u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624"
 
 ENTRIES = {
     # a phone at 1% battery, in its own voice
-    "u-lively-coyote-81-standup-alibi-sprint-7a5a6101": (
+    "u-agentfid001-last-words-at-1-percent-49a1b504": (
         200,
         "Listen closely: every password you own is in Notes, Notes is in me, and I'm at 1%.",
     ),
     # a changelog line for an everyday habit
-    "u-lively-coyote-81-standup-alibi-sprint-7a5a6101": (
+    "u-mgwals-release-notes-from-real-life-d5b2f040": (
         160,
         "v41.0.3: Fixed 'one more episode' looping six times. Known issue: it is 3:47 a.m. and the next one starts in 5 seconds.",
     ),
